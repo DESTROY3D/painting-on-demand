@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# [CLIENT TO UPDATE: replace with final domain before launch]
+Sitemap: https://www.paintingondemandservices.com/sitemap.xml
